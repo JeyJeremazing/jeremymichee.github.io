@@ -1,27 +1,35 @@
 <!DOCTYPE html>
+<html lang="fr">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio of Jérémy Michée</title>
+  <title>Portfolio de Jérémy Michée</title>
+  
+  <!-- Importation des polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
 
   <!-- Ajout de ?v=2 pour casser le cache mobile -->
-  <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=3" />
 
   <link rel="icon" type="image/jpeg" sizes="32x32" href="assets/images/portrait.jpg" />
 </head>
-
 
 <body>
   <!--START NAV BAR-->
   <header id="header">
     <nav id="navbar">
       <ul class="topnav">
-        <li><a class="active" href="#welcome-section">Home</a></li>
-        <li><a href="#projects">Development projects</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#certifications">Certifications</a></li>
+        <li><a class="active" href="#welcome-section">Présentation</a></li>
+        <li><a href="#bts">Présentation du BTS</a></li>
+        <li><a href="#cv">Mon parcours</a></li>
+        <li><a href="#presentation_entreprise">Mon entreprise</a></li>
+        <li><a href="#enterprise_work">Mes projets chez GACI</a></li>
+        <li><a href="#projects">Projets personnels</a></li>
+        <li><a href="#competences">Compétences acquises</a></li>
+        <li><a href="#veille_tech">Veille technologique</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li class="right"><a href="#about">About</a></li>
       </ul>
     </nav>
   </header>
@@ -34,199 +42,237 @@
         <img src="assets/images/portrait.jpg" alt="Photo de profil" class="profile-pic" />
       </div>
 
-      <h1>Welcome to my worlds</h1>
-      <p>
-        Hello and welcome to my <strong>portfolio</strong>! <br />
-        I’m a developer in apprenticeship, but that’s not all! I’m also a comic book artist,
-        character designer, and beatmaker. <br />
-        On this site, you’ll be able to see my work in all of these fields.
-        <br />
-        If you want to know more about my background, head over to the “About”
-        section.
-      </p>
+      <ul>
+        <li><h1>Jérémy Michée</h1></li>
+        <li><h2>Actuellement en reconversion BTS SIO SLAM</h2></li>
+        <li>FACULTÉ DES MÉTIERS DE L'ESSONNE — MASSY</li>
+      </ul>
     </section>
     <!--END WELCOME SECTION-->
 
+    <!-- START SECTION BTS -->
+    <section id="bts" class="section-block">
+      <h2 class="section-title">Présentation du BTS SIO SLAM</h2>
+      <p class="entreprise-intro">
+        Le BTS SIO forme des techniciens supérieurs à l'architecture et à la gestion des systèmes d'information en entreprise.
+        <br>J'ai choisi l'ingénierie logicielle (SLAM), motivé par le besoin concret de concevoir des applications et
+        <br>d'automatiser des processus pour résoudre des problématiques métier.
+        <br>Ma reconversion est guidée par l'envie de créer des outils utiles, qui répondent aux besoins réels des utilisateurs. À terme, j'aimerais mettre le développement informatique au service des équipes de terrain et leur simplifier les tâches du quotidien.
+      </p>
+
+      <div class="entreprise-grid">
+        <article class="entreprise-card">
+          <h3 class="card-title">Le tronc commun</h3>
+          <ul class="card-list">
+            <li><strong>Culture informatique :</strong> Architecture matérielle, systèmes d'exploitation Linux et Windows, droit de l'informatique.</li>
+            <li><strong>Cybersécurité :</strong> Gestion des risques, protection des données (RGPD) et sécurisation du système d'information.</li>
+          </ul>
+        </article>
+
+        <article class="entreprise-card tech-card">
+          <h3 class="card-title">Spécialité SLAM</h3>
+          <ul class="card-list">
+            <li><strong>Conception :</strong> Modélisation de bases de données (UML, Merise, SQL).</li>
+            <li><strong>Développement :</strong> Création d'applications web (client léger) et de logiciels (client lourd).</li>
+            <li><strong>Maintenance :</strong> Gestion du code avec Git et maintenance corrective.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <!-- END SECTION BTS -->
+
+    <!-- START SECTION PARCOURS -->
+    <section id="cv" class="section-block">
+      <h2 class="section-title">Mon parcours</h2>
+      <p class="entreprise-intro">
+        Un parcours atypique qui allie pédagogie, autonomie et rigueur technique.
+      </p>
+
+      <div class="entreprise-grid">
+        <article class="entreprise-card tech-card">
+          <h3 class="card-title">2024 - Présent</h3>
+          <ul class="card-list">
+            <li><strong>BTS SIO SLAM</strong> - Faculté des Métiers de l'Essonne</li>
+            <li><strong>Alternance :</strong> Développement au Bureau d'études de GACI Technologies (Python, GitLab).</li>
+          </ul>
+        </article>
+
+        <article class="entreprise-card">
+          <h3 class="card-title">2023 - 2025</h3>
+          <ul class="card-list">
+            <li><strong>Accompagnement pédagogique — TUMO</strong></li>
+            <li>Accompagnement d'étudiants dans l'apprentissage de la programmation (JavaScript, p5.js et C# avec Unity).</li>
+            <li>Développement de compétences de vulgarisation technique.</li>
+          </ul>
+        </article>
+
+        <article class="entreprise-card">
+          <h3 class="card-title">Expériences antérieures</h3>
+          <ul class="card-list">
+            <li><strong>Direction d'un centre de loisirs :</strong> cette expérience m'a appris à organiser une équipe, à gérer les priorités et à assumer des responsabilités managériales. Elle m'a aussi donné envie de développer des outils qui simplifient les tâches administratives des directeurs, afin qu'ils puissent consacrer davantage de temps à l'accompagnement des équipes et aux activités sur le terrain.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <!-- END SECTION PARCOURS -->
+
+    <!-- START ENTREPRISE SECTION -->
+    <section id="presentation_entreprise" class="section-block entreprise-section">
+      <h2 class="section-title">Mon alternance chez GACI Technologies</h2>
+      
+      <div class="entreprise-identity">
+        <img class="gaci-logo" src="assets/images/Logo_Gaci_White.png" alt="Logo de GACI Technologies" />
+        <p class="entreprise-intro">
+          Intégré au sein du <strong>Bureau d'études</strong>, je participe au cycle de développement logiciel de systèmes embarqués destinés à des environnements qualifiés.
+        </p>
+      </div>
+
+      <figure class="organigramme-figure">
+        <img class="organigramme-image" src="assets/images/Organigramme Gaci.png" alt="Organigramme de GACI Technologies en 2026" />
+        <figcaption>Organigramme de GACI Technologies — 2026</figcaption>
+      </figure>
+
+      <div class="entreprise-grid">
+        <!-- Carte 1 : Institutionnel -->
+        <article class="entreprise-card">
+          <h3 class="card-title">Chiffres clés et identité</h3>
+          <ul class="card-list">
+            <li><strong>Structure :</strong> PME fondée en 1992, forte de plus de 30 ans d'expertise.</li>
+            <li><strong>Ressources :</strong> 50 collaborateurs, capital de 2,6 M€.</li>
+            <li><strong>Implantation :</strong> Paris (Villebon sur Yvette) et Toulouse (Colommiers) (2 600 m²).</li>
+            <li><strong>Activité :</strong> Environ 1 000 systèmes produits par an et un carnet de commandes assuré sur trois ans.</li>
+          </ul>
+        </article>
+
+        <!-- Carte 2 : Métier -->
+        <article class="entreprise-card">
+          <h3 class="card-title">Cœur de métier</h3>
+          <ul class="card-list">
+            <li><strong>Secteur :</strong> Défense et industrie de pointe.</li>
+            <li><strong>Mission :</strong> Systèmes embarqués critiques.</li>
+            <li><strong>Culture :</strong> Innovation et maîtrise des risques en environnement exigeant.</li>
+          </ul>
+        </article>
+
+        <!-- Carte 3 : Technique (Mise en valeur) -->
+        <article class="entreprise-card tech-card">
+          <h3 class="card-title">Environnement technique</h3>
+          <ul class="card-list">
+            <li><strong>Langage :</strong> Python|C|C++</li>
+            <li><strong>Usine logicielle :</strong> GitLab.</li>
+            <li><strong>Méthodologie :</strong> Gestion de versions avec Git, travail collaboratif (demandes de fusion) et traçabilité industrielle.<br>
+            J'ai également pu participer à de la validation de produits, ce qui m'a permis d'avoir un pied dans l'électronique.</li>
+
+            <li><strong>Écosystème :</strong> 16 ingénieurs de la Direction Technique.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <!-- END ENTREPRISE SECTION -->
+
+    <!--START GACI PROJECT SECTION-->
+    <section id="enterprise_work" class="section-block">
+      <h2 class="section-title">Projet réalisé chez GACI</h2>
+
+      <div class="projects-grid">
+        <button class="project-tile image-project image-project-button" type="button" aria-haspopup="dialog" aria-controls="gaci-gallery">
+          <h3 class="card-title">Application de gestion GACI</h3>
+          <div class="project-gallery gaci-project-gallery">
+            <img class="project-image" src="assets/images/gaci%20projet/Capture%20d%E2%80%99%C3%A9cran%20du%202026-10-26%2007-19-58.png" alt="Application GACI, écran de gestion des Lexans" />
+            <img class="project-image" src="assets/images/gaci%20projet/Capture%20d%E2%80%99%C3%A9cran%20du%202026-10-26%2007-20-47.png" alt="Application GACI, formulaire de création d'un Lexan" />
+            <img class="project-image" src="assets/images/gaci%20projet/Capture%20d%E2%80%99%C3%A9cran%20du%202026-10-26%2007-21-06.png" alt="Application GACI, formulaire avec les champs de référence et de révision" />
+            <img class="project-image" src="assets/images/gaci%20projet/Capture%20d%E2%80%99%C3%A9cran%20du%202026-10-26%2007-21-28.png" alt="Application GACI, ajout d'un document PDF au Lexan" />
+            <img class="project-image" src="assets/images/gaci%20projet/Capture%20d%E2%80%99%C3%A9cran%20du%202026-10-26%2007-22-29.png" alt="Application GACI, gestion des Lexans et critères de recherche" />
+          </div>
+          <div class="image-project-description">
+            <p>
+              Interface de gestion des Lexans, coffrets et autres options, avec recherche par référence, sous-référence et révision, ainsi que l'ajout de documents PDF.
+            </p>
+            <p class="project-summary">Un outil métier pour retrouver et gérer les documents techniques GACI.</p>
+            <span class="project-open-hint">Cliquez pour parcourir les captures</span>
+          </div>
+        </button>
+      </div>
+
+      <dialog class="m2l-gallery-dialog" id="gaci-gallery" aria-label="Galerie des captures du projet GACI">
+        <div class="m2l-gallery-header">
+          <h3 id="gaci-gallery-title">Projet GACI — Captures d'écran</h3>
+          <button class="m2l-gallery-close" type="button" aria-label="Fermer la galerie">×</button>
+        </div>
+        <div class="m2l-gallery-slider">
+          <button class="m2l-gallery-arrow" type="button" data-direction="-1" aria-label="Image précédente">‹</button>
+          <figure class="m2l-gallery-slide">
+            <img class="m2l-gallery-active-image" src="assets/images/gaci%20projet/Capture%20d%E2%80%99%C3%A9cran%20du%202026-10-26%2007-19-58.png" alt="Application GACI, écran de gestion des Lexans" />
+            <figcaption class="m2l-gallery-caption"></figcaption>
+          </figure>
+          <button class="m2l-gallery-arrow" type="button" data-direction="1" aria-label="Image suivante">›</button>
+        </div>
+        <p class="m2l-gallery-count" aria-live="polite"></p>
+      </dialog>
+    </section>
+    <!--END GACI PROJECT SECTION-->
+
     <!--START PROJECTS SECTION -->
     <section id="projects" class="section-block">
-      <h2 class="section-title">Dev Projects</h2>
-      <h3>|HTML|CSS|JavaScript|Java|</h3>
+      <h2 class="section-title">Projets personnels</h2>
+      <h3>|PHP|MVC|JavaScript|HTML/CSS|RSS|</h3>
       <br>
-      <p>Click to see my work</p>
+      <p>Découvrez mes réalisations personnelles</p>
       <br>
 
       <div class="projects-grid">
-        <div class="web-dev-projects">
-          <a href="https://codepen.io/Jeremazzing/pen/OPVqNrp" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="https://images.squarespace-cdn.com/content/v1/54fc8146e4b02a22841f4df7/1656677700109-I4FAA71QIULB83VU8YA3/Art_of_1+%282%29.jpg"
-              alt="Tribute Page preview"
-            />
-            <p>Tribute Page [Practicing|HTML/CSS]</p>
-          </a>
-        </div>
+        <button class="project-tile image-project image-project-button" type="button" aria-haspopup="dialog" aria-controls="m2l-gallery">
+          <h3 class="card-title">M2L Gestion</h3>
+          <div class="project-gallery">
+            <img class="project-image" src="assets/images/01m2lGestion.png" alt="Page d'accueil de l'application M2L Gestion" />
+            <img class="project-image" src="assets/images/02m2lgestion.png" alt="Espace personnel et actions de gestion de l'application M2L Gestion" />
+          </div>
+          <div class="image-project-description">
+            <p>
+              Application web en architecture client léger réalisée dans le cadre de mon BTS SIO SLAM, en réponse à un besoin défini par un cahier des charges. Ce projet m'a permis de mettre en pratique l'architecture MVC, PHP et la programmation orientée objet.
+            </p>
+            <p><strong>Défi principal :</strong> sécuriser l'application et les données.</p>
+            <p class="project-summary">M2L Gestion facilite la gestion des salles et des réservations des Maisons des Ligues.</p>
+            <span class="project-open-hint">Cliquez pour afficher les images</span>
+          </div>
+        </button>
 
-        <div class="web-dev-projects">
-          <a href="https://codepen.io/Jeremazzing/pen/LEVvQLg" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="assets/images/Survey.jpg"
-              alt="Survey Page preview"
-            />
-            <p>Survey page [Practicing|HTML/CSS]</p>
-          </a>
-        </div>
-
-        <div class="web-dev-projects">
-          <a href="https://codepen.io/Jeremazzing/pen/NPxMwNN" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="assets/images/Palindrome.jpg"
-              alt="Project placeholder"
-            />
-            <p>palindromeChecker [Practicing|HTML/CSS/Javascript]</p>
-          </a>
-        </div>
-
-        <div class="web-dev-projects">
-          <a href="https://wisoussalsa.page.gd/index.html" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="assets/images/WSC.jpg"
-              alt="Project placeholder"
-            />
-            <p>Wissous Salsa Club [School Homework|HTML/CSS]</p>
-          </a>
-        </div>
-         <div class="web-dev-projects">
-          <a href="https://codepen.io/Jeremazzing/pen/emJrjRy" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="assets/images/DrawApp.jpg"
-              alt="Project placeholder"
-            />
-            <p>DrawingApp [Personnal Project|JavaScript/P5*]</p>
-          </a>
-        </div>
-        <div class="web-dev-projects">
-          <a href="https://codepen.io/Jeremazzing/pen/xbZjeQw" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="assets/images/sullyvaricelle.jpg"
-              alt="Project placeholder"
-            />
-            <p>Sully From MonsterInc "Varicelle" <br> [Exercice|JavaScript/P5*]</p>
-          </a>
-        </div>
-        <div class="web-dev-projects">
-          <a href="https://codepen.io/Jeremazzing/pen/EaPLJrj" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="assets/images/crazy-square.jpg"
-              alt="Project placeholder"
-            />
-            <p>CrazySquare <br> [Exercice|JavaScript/P5*]</p>
-          </a>
-        </div>
-        <div class="web-dev-projects">
-          <a href="https://github.com/jeremymichee?tab=overview&from=2022-12-01&to=2022-12-31" class="project project-tile" target="_blank">
-            <img
-              class="project-image"
-              src="assets/images/androidopenclassrooms.jpg"
-              alt="Project placeholder"
-            />
-            <p>I worked on several mobile projects during my training at <strong>OpenClassrooms</strong>. <br> [Openclassrooms|Java/AndroidStudio]</p>
-          </a>
-        </div>
+        <article class="project-tile portfolio-project">
+          <h3 class="card-title">Mon portfolio</h3>
+          <img class="project-image" src="assets/images/portfolio.png" alt="Capture d'écran de la page d'accueil de mon portfolio" />
+          <div class="image-project-description">
+            <p>J'ai conçu et développé ce portfolio pour présenter mon parcours, mes compétences et mes projets.</p>
+            <p>Il comprend une veille technologique qui récupère les flux RSS de plusieurs sites spécialisés afin de me tenir informé des nouveautés. Les articles sont actualisés chaque jour à 7 h lorsque le portfolio reste ouvert.</p>
+          </div>
+        </article>
       </div>
+
+      <dialog class="m2l-gallery-dialog" id="m2l-gallery" aria-label="Galerie des captures d'écran de M2L Gestion">
+        <div class="m2l-gallery-header">
+          <h3 id="m2l-gallery-title">M2L Gestion — Captures d'écran</h3>
+          <button class="m2l-gallery-close" type="button" aria-label="Fermer la galerie">×</button>
+        </div>
+        <div class="m2l-gallery-slider">
+          <button class="m2l-gallery-arrow" type="button" data-direction="-1" aria-label="Image précédente">‹</button>
+          <figure class="m2l-gallery-slide">
+            <img class="m2l-gallery-active-image" src="assets/images/01m2lGestion.png" alt="Page d'accueil de l'application M2L Gestion" />
+            <figcaption class="m2l-gallery-caption"></figcaption>
+          </figure>
+          <button class="m2l-gallery-arrow" type="button" data-direction="1" aria-label="Image suivante">›</button>
+        </div>
+        <p class="m2l-gallery-count" aria-live="polite"></p>
+      </dialog>
     </section>
     <!--END PROJECTS SECTION -->
 
-    <!--START GALLERY SECTION-->
-    <section id="gallery" class="section-block">
-      <h2 class="section-title">Gallery</h2>
-      <p>Click on the images below:</p>
-
-      <div class="row">
-        <div class="column">
-          <img
-            src="https://cdna.artstation.com/p/assets/images/images/088/938/556/large/michee-mata-projet-20250611121757.jpg?1749594203"
-            alt="B-Ballers in action"
-            onclick="myFunction(this);"
-          />
-        </div>
-        <div class="column">
-          <img
-            src="https://cdna.artstation.com/p/assets/images/images/081/306/046/large/michee-mata-projet-20241025100650.jpg?1729886830"
-            alt="Ape Skate"
-            onclick="myFunction(this);"
-          />
-        </div>
-        <div class="column">
-          <img
-            src="https://cdnb.artstation.com/p/assets/images/images/080/199/191/large/michee-mata-african-jungle-s-godess-20240921081732.jpg?1726942865"
-            alt="Arican Goddess"
-            onclick="myFunction(this);"
-          />
-        </div>
-        <div class="column">
-          <img
-            src="https://cdnb.artstation.com/p/assets/images/images/077/676/865/large/jeremy-michee-mata-gorilla-rage-20240703044242.jpg?1720047901"
-            alt="Face your own Rage"
-            onclick="myFunction(this);"
-          />
-        </div>
-        <div class="column">
-          <img
-            src="https://cdna.artstation.com/p/assets/images/images/082/763/832/large/michee-mata-projet-20241210094027.jpg?1733863339"
-            alt="Just Dance"
-            onclick="myFunction(this);"
-          />
-        </div>
-        <div class="column">
-          <img
-            src="https://cdna.artstation.com/p/assets/images/images/088/315/484/large/michee-mata-projet-20250522103928.jpg?1747954483"
-            alt="Black Beauty"
-            onclick="myFunction(this);"
-          />
-        </div>
-        <div class="column">
-          <img
-            src="https://cdnb.artstation.com/p/assets/images/images/089/366/437/large/michee-mata-projet-20241217111746.jpg?1750784238"
-            alt="A friend's order"
-            onclick="myFunction(this);"
-          />
-        </div>
-        <div class="column">
-          <img
-            src="https://cdnb.artstation.com/p/assets/images/images/083/990/089/large/michee-mata-projet-20250119031329.jpg?1737296057"
-            alt="Dinosaurs"
-            onclick="myFunction(this);"
-          />
-        </div>
-      </div>
-
-      <div class="lightbox" id="lightbox">
-        <span class="closebtn" onclick="document.getElementById('lightbox').style.display='none'">&times;</span>
-        <img id="expandedImg" />
-        <div id="imgtext"></div>
-      </div>
-    </section>
-    <!--END GALLERY SECTION-->
-
     <!--CERTIFICATIONS-->
-     <section id="certifications" class="section-block">
-      <h2 class="section-title">Certifications</h2>
-      <p>Responsive Design|<a href="https://www.freecodecamp.org/certification/jeremy_michee/responsive-web-design">FreeCodeCamp</a></p>
+    <section id="competences" class="section-block">
+      <h2 class="section-title">Certification</h2>
+      <p>Conception web adaptative | <a href="https://www.freecodecamp.org/certification/jeremy_michee/responsive-web-design">FreeCodeCamp</a></p>
 
       <div class="row">
         <div class="column">
-          <img
-            src="assets/images/Certification-Responsive Design-Jérémy_Michee-FreeCodeCamp-Juin 2025.png"
-            alt="Responsive Design"
-            onclick="myFunction(this);"
-          />
+          <img src="assets/images/Certification-Responsive Design-Jérémy_Michee-FreeCodeCamp-Juin 2025.png" alt="Certificat de conception web adaptative" onclick="myFunction(this);" />
         </div>
       </div>
 
@@ -236,63 +282,41 @@
         <div id="imgtext"></div>
       </div>
     </section>
+
+<!-- START SECTION VEILLE TECH -->
+    <section id="veille_tech" class="section-block">
+      <h2 class="section-title">Veille technologique</h2>
+      <p class="entreprise-intro">
+        Une sélection d'articles d'IT-Connect, Developpez.com, Next (anciennement Next INpact), Tech2Tech, LinuxFr.org et du Journal du Net est disponible dès l'ouverture. Les flux RSS actualisent cette sélection à l'ouverture et chaque jour à 7 h si la page reste ouverte.
+      </p>
+      <div class="veille-controls">
+        <button id="veille-refresh" class="btn veille-refresh" type="button">Actualiser les articles</button>
+      </div>
+      <p id="veille-status" class="veille-status" role="status" aria-live="polite">Articles de veille prêts — actualisation des flux RSS…</p>
+
+      <div id="rss-feed-container" class="projects-grid"></div>
+    </section>
+    <!-- END SECTION VEILLE TECH -->
 
     <!--START CONTACT SECTION-->
     <section id="contact" class="contact-section">
       <div class="contact-section-header">
-        <h2 class="section-title">Let's work together...</h2>
+        <h2 class="section-title">Construisons vos projets ensemble</h2>
       </div>
 
       <div class="contact-links">
-        <a
-          href="https://github.com/JeyJeremazing"
-          target="_blank"
-          class="btn contact-details"
-        >
+        <a href="https://github.com/jeremymichee" target="_blank" rel="noopener noreferrer" class="btn contact-details">
           <i class="fab fa-github"></i> GitHub
         </a>
-
-        <a
-          href="mailto:jeremy.michee@hotmail.fr"
-          class="btn contact-details"
-        >
-          <i class="fas fa-at"></i> Send a mail
+        <a href="mailto:jeremy.michee@hotmail.fr" class="btn contact-details">
+          <i class="fas fa-at"></i> Envoyer un courriel
         </a>
-
-        <a
-          href="https://www.linkedin.com/in/jérémy-michée-77ab45354"
-          target="_blank"
-          class="btn contact-details"
-        >
+        <a href="https://www.linkedin.com/in/jérémy-michée-77ab45354" target="_blank" class="btn contact-details">
           <i class="fab fa-linkedin"></i> LinkedIn
         </a>
       </div>
     </section>
     <!--END CONTACT SECTION-->
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="section-block">
-      <div class="profile">
-        <img src="assets/images/portrait-realiste.jpg" alt="Photo de profil" class="profile-pic" />
-      </div>
-
-      <h2 class="section-title">About Me</h2>
-      <p class="about-text">
-        My name is <strong>Jeremy Michée</strong>, I’m 37 years old, and I’m currently retraining in computer science.
-        I’m studying for a <strong>BTS SIO, SLAM</strong> at the CFA of the <strong>Faculté des Métiers de l'Essonne in Massy</strong>, where I’m learning to build applications and develop software.
-        <br /><br />
-        For two years, I worked at TUMO as a coach for students, helping them develop their skills in programming.
-        This experience allowed me to enhance my knowledge — especially in JavaScript.
-        <br /><br />
-        Alongside this, I taught myself HTML and CSS, and I earned a <strong>FreeCodeCamp certification</strong> in <strong>Responsive Web Design</strong>.
-        <br /><br />
-        I’m also passionate about drawing and music production (MAO), both of which I learned on my own.
-        These creative fields inspire me to combine art and technology in everything I do.
-        <br /><br />
-        My goal is to become an <strong>AI engineer</strong>, and to create innovative projects at the crossroads of code, creativity, and human expression.
-      </p>
-    </section>
-    <!-- END ABOUT SECTION -->
   </main>
 
   <!-- NAV BAR ACTIVE STATE SCRIPT -->
@@ -303,6 +327,49 @@
       link.addEventListener('click', function () {
         navLinks.forEach((l) => l.classList.remove('active'));
         this.classList.add('active');
+      });
+    });
+
+    document.querySelectorAll('.image-project-button').forEach((projectButton) => {
+      const projectImages = [...projectButton.querySelectorAll('.project-gallery img')];
+      const projectGallery = document.getElementById(projectButton.getAttribute('aria-controls'));
+      const activeImage = projectGallery.querySelector('.m2l-gallery-active-image');
+      const caption = projectGallery.querySelector('.m2l-gallery-caption');
+      const imageCount = projectGallery.querySelector('.m2l-gallery-count');
+      let activeIndex = 0;
+
+      function afficherImage(index) {
+        activeIndex = (index + projectImages.length) % projectImages.length;
+        const image = projectImages[activeIndex];
+        activeImage.src = image.src;
+        activeImage.alt = image.alt;
+        caption.textContent = image.alt;
+        imageCount.textContent = `${activeIndex + 1} / ${projectImages.length}`;
+      }
+
+      projectButton.addEventListener('click', (event) => {
+        const clickedImage = event.target.closest('.project-gallery img');
+        afficherImage(clickedImage ? projectImages.indexOf(clickedImage) : 0);
+        projectGallery.showModal();
+      });
+      projectGallery.querySelector('.m2l-gallery-close').addEventListener('click', () => {
+        projectGallery.close();
+      });
+      projectGallery.querySelectorAll('.m2l-gallery-arrow').forEach((button) => {
+        button.addEventListener('click', () => {
+          afficherImage(activeIndex + Number(button.dataset.direction));
+        });
+      });
+      projectGallery.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+          event.preventDefault();
+          afficherImage(activeIndex + (event.key === 'ArrowRight' ? 1 : -1));
+        }
+      });
+      projectGallery.addEventListener('click', (event) => {
+        if (event.target === projectGallery) {
+          projectGallery.close();
+        }
       });
     });
 
@@ -317,8 +384,353 @@
     }
   </script>
 
+  <!-- SCRIPT DE VEILLE TECHNOLOGIQUE -->
+  <script>
+    const fluxVeille = [
+      { name: 'IT-Connect', url: 'https://www.it-connect.fr/feed/' },
+      { name: 'Developpez.com', url: 'https://www.developpez.com/index/rss' },
+      { name: 'Next (ex-Next INpact)', url: 'https://next.ink/feed/' },
+      { name: 'Tech2Tech', url: 'https://www.tech2tech.fr/feed/' },
+      { name: 'LinuxFr.org', url: 'https://linuxfr.org/news.atom' },
+      { name: 'Journal du Net', url: 'https://www.journaldunet.com/rss/' }
+    ];
+    const cleCacheVeille = 'portfolio-veille-rss-v4';
+    const imageVeilleParDefaut = 'assets/images/imageDeFond.jpg';
+    const conteneurVeille = document.getElementById('rss-feed-container');
+    const statutVeille = document.getElementById('veille-status');
+    const boutonActualiserVeille = document.getElementById('veille-refresh');
+    const heureMiseAJour = 7;
+    const nombreArticlesParFlux = 1;
+    let miseAJourEnCours = false;
+    const articlesParDefaut = [
+      {
+        title: 'Pulse : les journaux d’événements de Windows facilement lisibles, avec de l’IA locale',
+        url: 'https://www.it-connect.fr/pulse-journaux-evenements-de-windows-facilement-lisibles-avec-ia-locale/',
+        image: '',
+        source: 'IT-Connect'
+      },
+      {
+        title: 'Microsoft publie PowerToys 0.102 avec de nouveaux utilitaires et des améliorations de la palette de commandes',
+        url: 'https://windows.developpez.com/actu/388405/Microsoft-publie-PowerToys-0-102-avec-de-nouveaux-utilitaires-de-verrouillage-du-bouton-de-la-souris-et-de-masquage-du-curseur-des-ameliorations-apportees-a-la-palette-de-commandes-et-plus-encore/',
+        image: 'https://www.developpez.com/images/logos/microsoft.png',
+        source: 'Developpez.com'
+      },
+      {
+        title: 'GPU Unlock : on « débride » une GeForce RTX 3070 Ti… et ça marche',
+        url: 'https://next.ink/263829/gpu-unlock-on-debride-une-geforce-rtx-3070-ti-et-ca-marche/',
+        image: 'https://next.ink/wp-content/uploads/2026/10/Nitro-rtx2.webp',
+        source: 'Next (ex-Next INpact)'
+      },
+      {
+        title: 'Atera : la solution idéale pour les MSP et services informatique ?',
+        url: 'https://www.tech2tech.fr/atera-la-solution-ideale-pour-les-msp-et-services-informatique/',
+        image: 'https://www.tech2tech.fr/wp-content/uploads/2023/04/ATERA-708x398.jpg',
+        source: 'Tech2Tech'
+      },
+      {
+        title: 'Journées Open Food Facts 2026 - 13/14 novembre - Paris',
+        url: 'https://linuxfr.org/news/journees-open-food-facts-2026-13-14-novembre-paris',
+        image: '',
+        source: 'LinuxFr.org'
+      },
+      {
+        title: 'Entrée en bourse d’Anthropic : notre dashboard interactif pour comprendre l’opération',
+        url: 'https://www.journaldunet.com/intelligence-artificielle/1557181-ipo-anthropic-le-dashboard-pour-tout-comprendre-en-un-coup-d-oeil/',
+        image: 'https://img-0.journaldunet.com/Z3HvccC2DF-K98YY3HcKGvHLQNU=/1280x/smart/84d36f0546794ca89ebd012cdf4db8eb/ccmcms-jdn/39545581.png',
+        source: 'Journal du Net'
+      }
+    ];
+    afficherArticles(articlesParDefaut);
+
+    function dateLocaleCle(date = new Date()) {
+      const annee = date.getFullYear();
+      const mois = String(date.getMonth() + 1).padStart(2, '0');
+      const jour = String(date.getDate()).padStart(2, '0');
+      return `${annee}-${mois}-${jour}`;
+    }
+
+    function lireCacheVeille() {
+      try {
+        const cache = JSON.parse(localStorage.getItem(cleCacheVeille) || 'null');
+        return cache && Array.isArray(cache.articles) ? cache : null;
+      } catch (erreur) {
+        console.warn('Le cache local de la veille est indisponible :', erreur);
+        return null;
+      }
+    }
+
+    function enregistrerCacheVeille(cache) {
+      try {
+        localStorage.setItem(cleCacheVeille, JSON.stringify(cache));
+      } catch (erreur) {
+        console.warn('Impossible de conserver les articles de la veille en cache :', erreur);
+      }
+    }
+
+    function urlSecurisee(valeur) {
+      try {
+        const url = new URL(valeur);
+        return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
+      } catch {
+        return '';
+      }
+    }
+
+    function imageDepuisContenu(html) {
+      if (!html) return '';
+      const documentArticle = new DOMParser().parseFromString(html, 'text/html');
+      return documentArticle.querySelector('img[src]')?.getAttribute('src') || '';
+    }
+
+    function normaliserArticle(article, source) {
+      const lien = urlSecurisee(article.url || article.external_url);
+      const titre = typeof article.title === 'string' ? article.title.trim() : '';
+      if (!lien || !titre) return null;
+
+      const image = article.image
+        || article.banner_image
+        || article.attachments?.find((piece) => piece.mime_type?.startsWith('image/'))?.url
+        || imageDepuisContenu(article.content_html || article.summary);
+
+      return {
+        title: titre,
+        url: lien,
+        image: urlSecurisee(image),
+        source,
+        date: typeof article.date_published === 'string' ? article.date_published : ''
+      };
+    }
+
+    async function enrichirImageArticle(article) {
+      if (article.image) return article;
+
+      try {
+        const urlAPIImage = `https://api.microlink.io/?url=${encodeURIComponent(article.url)}`;
+        const reponse = await fetch(urlAPIImage);
+        if (!reponse.ok) {
+          throw new Error(`Le service d'images a répondu avec le statut ${reponse.status}.`);
+        }
+
+        const donnees = await reponse.json();
+        const image = urlSecurisee(donnees.data?.image?.url);
+        return image ? { ...article, image } : article;
+      } catch (erreur) {
+        console.warn(`Illustration indisponible pour l'article « ${article.title} » :`, erreur);
+        return article;
+      }
+    }
+
+    function afficherArticles(articles) {
+      conteneurVeille.replaceChildren();
+
+      if (!articles.length) {
+        const message = document.createElement('p');
+        message.className = 'veille-message';
+        message.textContent = 'Aucun article disponible pour le moment.';
+        conteneurVeille.append(message);
+        return;
+      }
+
+      articles.forEach((article) => {
+        const carte = document.createElement('div');
+        carte.className = 'web-dev-projects';
+
+        const lien = document.createElement('a');
+        lien.className = 'project project-tile veille-card';
+        lien.href = urlSecurisee(article.url);
+        lien.target = '_blank';
+        lien.rel = 'noopener noreferrer';
+
+        const image = document.createElement('img');
+        image.className = 'project-image veille-image';
+        image.src = urlSecurisee(article.image) || imageVeilleParDefaut;
+        image.alt = article.image ? `Illustration de l'article : ${article.title}` : 'Illustration par défaut de la veille technologique';
+        image.loading = 'lazy';
+        image.addEventListener('error', () => {
+          if (image.src.endsWith(imageVeilleParDefaut)) return;
+          image.src = imageVeilleParDefaut;
+          image.alt = 'Illustration par défaut de la veille technologique';
+        }, { once: true });
+
+        const titre = document.createElement('p');
+        titre.className = 'veille-article-title';
+        titre.textContent = article.title;
+
+        const source = document.createElement('span');
+        source.className = 'veille-source';
+        source.textContent = article.source || 'Veille technologique';
+
+        const lireSuite = document.createElement('span');
+        lireSuite.className = 'veille-read-more';
+        lireSuite.textContent = 'Lire l’article';
+        titre.append(document.createElement('br'), source, document.createElement('br'), lireSuite);
+
+        lien.append(image, titre);
+        carte.append(lien);
+        conteneurVeille.append(carte);
+      });
+    }
+
+    function afficherDateMiseAJour(date) {
+      const dateFormatee = new Intl.DateTimeFormat('fr-FR', {
+        dateStyle: 'short',
+        timeStyle: 'short'
+      }).format(new Date(date));
+      statutVeille.textContent = `Dernière mise à jour : ${dateFormatee}`;
+    }
+
+    async function actualiserVeille() {
+      if (miseAJourEnCours) return false;
+      miseAJourEnCours = true;
+      boutonActualiserVeille.disabled = true;
+      boutonActualiserVeille.textContent = 'Actualisation en cours…';
+
+      try {
+        const resultatsFlux = await Promise.all(fluxVeille.map(async (flux) => {
+          try {
+            const urlAPIFlux = `https://feed2json.org/convert?url=${encodeURIComponent(flux.url)}`;
+            const reponse = await fetch(urlAPIFlux, { cache: 'no-store' });
+            if (!reponse.ok) {
+              throw new Error(`Le service RSS a répondu avec le statut ${reponse.status}.`);
+            }
+
+            const donnees = await reponse.json();
+            if (!Array.isArray(donnees.items)) {
+              throw new Error('Format de flux RSS inattendu.');
+            }
+
+            const articles = donnees.items
+              .map((article) => normaliserArticle(article, flux.name))
+              .filter(Boolean)
+              .slice(0, nombreArticlesParFlux);
+            return { name: flux.name, articles };
+          } catch (erreur) {
+            console.warn(`Impossible de charger le flux ${flux.name} :`, erreur);
+            return { name: flux.name, articles: [] };
+          }
+        }));
+        const sourcesDisponibles = resultatsFlux.filter((resultat) => resultat.articles.length);
+        if (!sourcesDisponibles.length) {
+          throw new Error('Aucun des six flux de veille ne contient d’article exploitable.');
+        }
+
+        const articlesSansImages = resultatsFlux.map((resultat) => {
+          if (resultat.articles.length) return resultat.articles[0];
+          return articlesParDefaut.find((article) => article.source === resultat.name);
+        });
+        if (!articlesSansImages.length) {
+          throw new Error('Impossible de constituer les six panneaux de veille.');
+        }
+        const articles = [];
+        for (const [index, article] of articlesSansImages.entries()) {
+          articles.push(await enrichirImageArticle(article));
+          if (index < articlesSansImages.length - 1) {
+            await new Promise((resolve) => window.setTimeout(resolve, 500));
+          }
+        }
+        const cache = { updatedAt: new Date().toISOString(), articles };
+        afficherArticles(articles);
+        enregistrerCacheVeille(cache);
+        const fluxDisponibles = sourcesDisponibles.map((resultat) => resultat.name);
+        const dateFormatee = new Intl.DateTimeFormat('fr-FR', {
+          dateStyle: 'short',
+          timeStyle: 'short'
+        }).format(new Date(cache.updatedAt));
+        const fluxManquants = resultatsFlux
+          .filter((resultat) => !resultat.articles.length)
+          .map((resultat) => resultat.name);
+        const listeFluxDisponibles = new Intl.ListFormat('fr-FR', {
+          style: 'long',
+          type: 'conjunction'
+        }).format(fluxDisponibles);
+        statutVeille.textContent = `Dernière mise à jour : ${dateFormatee} — ${listeFluxDisponibles}${
+          fluxManquants.length ? ` (flux indisponible : ${fluxManquants.join(', ')})` : ''
+        }`;
+        return true;
+      } catch (erreur) {
+        console.error('Échec de la mise à jour de la veille technologique :', erreur);
+        const cache = lireCacheVeille();
+        if (cache) {
+          afficherArticles(cache.articles);
+          statutVeille.textContent = 'Mise à jour impossible : affichage des derniers articles enregistrés.';
+        } else {
+          afficherArticles(articlesParDefaut);
+          statutVeille.textContent = 'Articles de veille par défaut affichés — flux RSS temporairement indisponible.';
+        }
+        return false;
+      } finally {
+        miseAJourEnCours = false;
+        boutonActualiserVeille.disabled = false;
+        boutonActualiserVeille.textContent = 'Actualiser les articles';
+      }
+    }
+
+    function miseAJourQuotidienneDue() {
+      const cache = lireCacheVeille();
+      if (new Date().getHours() < heureMiseAJour) return false;
+      if (!cache?.updatedAt) return true;
+
+      const derniereMiseAJour = new Date(cache.updatedAt);
+      return dateLocaleCle(derniereMiseAJour) !== dateLocaleCle()
+        || derniereMiseAJour.getHours() < heureMiseAJour;
+    }
+
+    function programmerProchaineMiseAJour() {
+      const maintenant = new Date();
+      const prochaineMiseAJour = new Date(maintenant);
+      prochaineMiseAJour.setHours(heureMiseAJour, 0, 0, 0);
+      if (prochaineMiseAJour <= maintenant) {
+        prochaineMiseAJour.setDate(prochaineMiseAJour.getDate() + 1);
+      }
+
+      window.setTimeout(async () => {
+        if (!await actualiserVeille()) {
+          programmerNouvelleTentative();
+          return;
+        }
+        programmerProchaineMiseAJour();
+      }, Math.max(1000, prochaineMiseAJour.getTime() - maintenant.getTime()));
+    }
+
+    function programmerNouvelleTentative() {
+      window.setTimeout(async () => {
+        if (await actualiserVeille()) {
+          programmerProchaineMiseAJour();
+        } else {
+          programmerNouvelleTentative();
+        }
+      }, 15 * 60 * 1000);
+    }
+
+    async function demarrerVeille() {
+      const cache = lireCacheVeille();
+      if (cache) {
+        afficherArticles(cache.articles);
+        if (cache.updatedAt) afficherDateMiseAJour(cache.updatedAt);
+      } else {
+        afficherArticles(articlesParDefaut);
+      }
+
+      if (!await actualiserVeille()) {
+        programmerNouvelleTentative();
+        return;
+      }
+      programmerProchaineMiseAJour();
+    }
+
+    boutonActualiserVeille.addEventListener('click', actualiserVeille);
+    window.addEventListener('focus', () => {
+      if (miseAJourQuotidienneDue()) actualiserVeille();
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && miseAJourQuotidienneDue()) actualiserVeille();
+    });
+
+    demarrerVeille();
+  </script>
+
   <footer id="footer">
-    <p>© 2025 Jeremy Michee. All rights reserved.</p>
+    <p>© 2026 Jérémy Michée. Tous droits réservés.</p>
   </footer>
 </body>
 </html>

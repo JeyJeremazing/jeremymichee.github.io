@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title">
+  <title id="title">Illustration par défaut de la veille technologique</title>
+  <rect width="800" height="450" fill="#282c34"/>
+  <rect x="260" y="100" width="280" height="210" rx="16" fill="#1e222a" stroke="#00f0ff" stroke-width="8"/>
+  <path d="M310 165h180M310 210h140M310 255h100" fill="none" stroke="#aab2c0" stroke-linecap="round" stroke-width="14"/>
+  <circle cx="520" cy="300" r="54" fill="#bd40b9"/>
+  <path d="M520 270v60M490 300h60" stroke="#fff" stroke-linecap="round" stroke-width="12"/>
+</svg>
